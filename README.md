@@ -2,6 +2,10 @@
 
 
 
+!\[CI](https://github.com/narasimhaaruru05-netizen/churn-mlops-pipeline/actions/workflows/ci.yml/badge.svg)
+
+
+
 Self-healing MLOps pipeline for customer churn prediction with automated KS-test drift detection, challenger retraining, MLflow experiment tracking, artifact serialization (`joblib`), champion/challenger promotion logic, unit tests (`pytest`), and GitHub Actions CI.
 
 
@@ -41,4 +45,6 @@ python src\\evaluate.py
 python src\\pipeline.py run
 
 python -m pytest -v
+
+```
 
